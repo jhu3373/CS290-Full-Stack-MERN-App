@@ -1,4 +1,4 @@
-# Exercise Tracker
+# Full Stack MERN App (Portfolio Assignment)
 
 A Full Stack MERN App for CS 290. The application uses React for the user interface and a Node.js, Express, and MongoDB REST API for persistent exercise data.
 
